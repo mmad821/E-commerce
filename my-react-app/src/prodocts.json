@@ -1,0 +1,269 @@
+[
+
+
+    {
+        "name":"گوشی موبایل سامسونگ مدل Galaxy S25 FE دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت ",
+        "image":"/image/13607029.jpg",
+        "id":1,
+        "category":"mobail"
+
+    },
+
+      {
+        "name":"گوشی موبایل اپل مدل iPhone 17 Pro ZAA ظرفیت 256 گیگابایت و رم 12 گیگابایت حافظه یک ترابایت  ",
+        "image":"/image/13598748.jpg",
+            "id":2,
+            "category":"mobail"
+
+    },
+     
+      {
+        "name":"گوشی موبایل سامسونگ مدل Galaxy S25 Ultra دو سیم کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت",
+        "image":"/image/sum2.jpg",
+            "id":3,
+            "category":"mobail"
+
+    },
+      {
+        "name":"گوشی موبایل سامسونگ مدل Galaxy A26 دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+        "image":"/image/sum3.jpg",
+            "id":4,
+            "category":"mobail"
+
+    },{
+        "name":"گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128گیگابایت و رم 6 گیگابایت",
+        "image":"/image/sum4.jpg",
+            "id":5,
+            "category":"mobail"
+
+    },
+      {
+        "name":"وشی موبایل سامسونگ مدل Galaxy S25 Plus دو سیم کارت ظرفیت 512 گیگابایت و رم 12 گیگابایت",
+        "image":"/image/sum5.jpg",
+            "id":6,
+            "category":"mobail"
+
+    },
+     
+      {
+        "name":"گوشی موبایل سامسونگ مدل Galaxy S26 Ultra دو سیم‌کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت",
+        "image":"/image/sum6.jpg",
+        "id":7,
+        "category":"mobail"
+
+    },
+    
+  {
+    "name":"دسته بازی پلی استیشین 4 رنگ مشکی",
+    "image":"/image/daste1.webp",
+    "id":8,
+    "category":"console"
+  },
+
+  {
+    "name":"کنسول پلی استیشن 4  رنگ گلد",
+    "image":"/image/console.jpg",
+    "id":9,
+    "category":"console"
+  },
+    {
+    "name":"دسته PS5 دوال سنس | اصلی | آکبند | رنگ سفید مرواریدی chroma pearl",
+    "image":"/image/daste3.webp",
+    "id":10,
+    "category":"console"
+  },
+    {
+    "name":"دسته PS5 دوال سنس | اصلی | آکبند | رنگ آبی Starlight Blue",
+    "image":"/image/daste4.webp",
+    "id":11,
+    "category":"console"
+  },
+    {
+    "name":"کنسول پلی استیشین 5  رنگ سفید",
+    "image":"/image/console4.jpg",
+    "id":12,
+    "category":"console"
+  },
+   {
+    "name":"دسته PS5 دوال سنس | اصلی | آکبند | رنگ مشکی",
+    "image":"/image/daste5.webp",
+    "id":13,
+    "category":"console"
+  },
+   {
+    "name":"کنسول پلی استیشین 5 رنگ مشکی",
+    "image":"/image/console3.jpg",
+    "id":14,
+    "category":"console"
+  }, {
+    "name":"دسته PS5 دوال سنس | اصلی | آکبند | رنگ مشکی",
+    "image":"/image/daste5.webp",
+    "id":15,
+    "category":"console"
+  }, {
+    "name":"کنسول پلی استیشین 5  رنگ سفید اسلیم",
+    "image":"/image/console4.jpg",
+    "id":16,
+    "category":"console"
+  },
+  {
+    "name":"اسپیکر بلوتوثی قابل شارژ ترانیو مدل BS42",
+    "image":"/image/bolo1.webp",
+    "id":17,
+    "category":"bolototh"
+  },
+   {
+    "name":"اسپیکر بلوتوث سوپر باس ZQS1475 برند ZQS با پنل نورانی RGB",
+    "image":"/image/bolo2.webp",
+    "id":18,
+    "category":"bolototh"
+  },
+   {
+    "name":"اسپیکر بلوتوث شارژی GTS-1835 برند GREATNICE با چراغ رنگی",
+    "image":"/image/bolo3.webp",
+    "id":19,
+    "category":"bolototh"
+  },
+   {
+    "name":"اسپیکر بلوتوث طرح خودرو کلاسیک - اسپیکر بلوتوث مرسدس بنز 300sl",
+    "image":"/image/bolo4.webp",
+    "id":20,
+    "category":"bolototh"
+  },
+   {
+    "name":"مشخصات میکروفون با سیم مناسب برای اسپیکرهای قابل حمل",
+    "image":"/image/bolo5.webp",
+    "id":21,
+    "category":"bolototh"
+  },
+   {
+    "name":"اسپیکر بلوتوث Dudao مدل Y9S | به همراه ویدیو محصول",
+    "image":"/image/bolo6.webp",
+    "id":22,
+    "category":"bolototh"
+  },
+   {
+    "name":"مشخصات اسپیکر KOLEER S158| به همراه ویدیو محصول",
+    "image":"/image/bolo7.webp",
+    "id":23,
+    "category":"bolototh"
+  },  {
+    "name":"باتری  سکه ای رناتا اصل",
+    "image":"/image/batry1.jpg",
+    "id":24,
+    "category":"batry"
+  },
+   {
+    "name":"مشخصات باتری سکه ای رناتا Renata CR1616 - اصلی",
+    "image":"/image/batry2.jpg",
+    "id":25,
+    "category":"batry"
+  },
+   {
+    "name":"مشخصات باتری سکه ای رناتا Renata CR2025 - اصلی",
+    "image":"/image/batry3.jpg",
+    "id":26,
+    "category":"batry"
+  },
+   {
+    "name":"مشخصات باتری سمعک اکو 312 پلاس - اصلی",
+    "image":"/image/batry4.jpg",
+    "id":27,
+    "category":"batry"
+  },
+   {
+    "name":"باتری اصلی پاناسونیک مدل P105",
+    "image":"/image/batry5.jpg",
+    "id":28,
+    "category":"batry"
+  },
+   {
+    "name":"مشخصات باتری سمعک اکو 13 - اصلی",
+    "image":"/image/batry6.jpg",
+    "id":29,
+    "category":"batry"
+  },{
+    "name":"شارژر آیفون 5 وات یواس بی",
+    "image":"/image/janbi1.jpg",
+    "id":30,
+    "category":"janbi"
+  },
+  {
+    "name":"هندزفری با سیم آیفون جک لایتنینگ | EarPods",
+    "image":"/image/janbi2.jpg",
+    "id":31,
+    "category":"janbi"
+  },
+  {
+    "name":"کیف محافظ چرمی Peacocktion آیفون XS Max",
+    "image":"/image/janbi4.jpg",
+    "id":32,
+    "category":"janbi"
+  },
+  {
+    "name":"تبدیل OTG میکرو یو اس بی سامسونگ",
+    "image":"/image/janbi5.jpg",
+    "id":33,
+    "category":"janbi"
+  },
+  {
+    "name":"تبدیل OTG تایپ سی سامسونگ",
+    "image":"/image/janbi6.jpg",
+    "id":34,
+    "category":"janbi"
+  },{
+    "name":"هدفون کپی درجه یک اپل مدل Earpods",
+    "image":"/image/janbi7.jpg",
+    "id":35,
+    "category":"janbi"
+  },{
+    "name":"کیف محافظ ایفون 8",
+    "image":"/image/janbi8.jpg",
+    "id":36,
+    "category":"janbi"
+  },{
+    "name":"سری سلیکونی ایرپاد پرو",
+    "image":"/image/hephon1.webp",
+    "id":37,
+    "category":"hedphone"
+  }
+  ,{
+    "name":"هدفون بلوتوث سلبریت Celebrat A23",
+    "image":"/image/hedphone2.jpg",
+    "id":38,
+    "category":"hedphone"
+  },{
+    "name":"هدفون پرووان مدل PHB3520 | هدفون ProOne PHB3520",
+    "image":"/image/hedphon3.jpg",
+    "id":39,
+    "category":"hedphone"
+  },{
+    "name":"هندزفری ارلدام ET-E9",
+    "image":"/image/hedphone4.jpg",
+    "id":40,
+    "category":"hedphone"
+  },{
+    "name":"هندزفری عروسکی در طرح های دخترانه و پسرانه",
+    "image":"/image/hedphine5.webp",
+    "id":41,
+    "category":"hedphone"
+  },{
+    "name":"هندزفری سلبریت مدل Celebrat G6",
+    "image":"/image/hedphone6.webp",
+    "id":42,
+    "category":"hedphone"
+  },{
+    "name":"تبدیل تایپ سی به جک 3.5 میلی متری سامسونگ | اصلی",
+    "image":"/image/hedphon7.webp",
+    "id":43,
+    "category":"hedphone"
+  }
+
+]
+
+
+
+
+
+
+
